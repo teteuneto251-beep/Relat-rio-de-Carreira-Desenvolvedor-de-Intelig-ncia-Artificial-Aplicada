@@ -1,0 +1,136 @@
+
+
+# 📑 Relatório de Carreira – Desenvolvedor de Inteligência Artificial Aplicada
+
+---
+
+🧩 **VISÃO DO DIA A DIA**  
+Como é o trabalho de um(a) Desenvolvedor de IA Aplicada:  
+- Implementar modelos de machine learning em aplicações reais  
+- Integrar APIs e frameworks de IA em sistemas  
+- Trabalhar com dados para treinar e validar modelos  
+- Colaborar com equipes de produto e engenharia  
+- Documentar e otimizar soluções inteligentes  
+- Publicar projetos e código em GitHub para portfólio  
+
+---
+
+🧠 **MAPA DE SKILLS**  
+
+**CORE SKILLS (essenciais):**  
+- Programação em Python  
+- Fundamentos de Machine Learning  
+- Estrutura de dados e algoritmos  
+- Versionamento de código com Git/GitHub  
+
+**NICE-TO-HAVE (complementares):**  
+- Noções de estatística aplicada  
+- Conceitos de DevOps e deploy em nuvem  
+
+**FERRAMENTAS E TECNOLOGIAS:**  
+- TensorFlow / PyTorch  
+- Pandas / NumPy  
+- Git e GitHub  
+- Jupyter Notebook  
+
+---
+
+📅 **ROADMAP DE 120 DIAS**  
+**Adaptado para: 3 horas/semana**  
+
+### MÊS 1 – FUNDAMENTOS  
+**SEMANA 1-2:**  
+- Revisar lógica de programação em Python  
+- Introdução a bibliotecas de dados (NumPy, Pandas)  
+
+**SEMANA 3-4:**  
+- Conceitos básicos de Machine Learning  
+- Treinar modelos simples (regressão linear, classificação)  
+
+---
+
+### MÊS 2 – PRÁTICA  
+**SEMANA 5-6:**  
+- Explorar TensorFlow e PyTorch  
+- Criar modelos básicos de redes neurais  
+
+**SEMANA 7-8:**  
+- Trabalhar com datasets reais (MNIST, Iris)  
+- Avaliar métricas de desempenho (accuracy, precision, recall)  
+
+---
+
+### MÊS 3 – PORTFÓLIO E GITHUB  
+**SEMANA 9-10:**  
+- Criar repositório no GitHub  
+- Publicar código de projetos simples com README bem estruturado  
+
+**SEMANA 11-12:**  
+- Desenvolver projeto de portfólio com IA aplicada  
+- Documentar código e resultados no GitHub  
+
+---
+
+### MÊS 4 – PREPARAÇÃO PARA MERCADO  
+**SEMANA 13-14:**  
+- Simular entrevistas técnicas  
+- Revisar fundamentos e consolidar aprendizado  
+
+**SEMANA 15-16:**  
+- Criar apresentação do portfólio (slides + GitHub)  
+- Networking em comunidades de IA e DIO  
+
+---
+
+🚀 **PROJETO DE PORTFÓLIO**  
+
+**PROJETO:** Classificador de Imagens com IA  
+
+**O QUE FAZER:**  
+Criar uma aplicação que recebe imagens e classifica em categorias (ex.: gatos vs. cachorros).  
+
+**ENTREGÁVEIS:**  
+- Código em Python com TensorFlow/PyTorch  
+- Dataset organizado e pré-processado  
+- Relatório com métricas de desempenho  
+- Repositório público no GitHub com README detalhado  
+
+**CRITÉRIOS DE ACEITAÇÃO:**  
+- Modelo treinado com acurácia mínima de 80%  
+- Interface simples para testar o classificador  
+- Documentação clara no GitHub  
+
+**DICA:** Use datasets públicos como CIFAR-10 ou MNIST para acelerar o desenvolvimento.  
+
+---
+
+💬 **ROTEIRO DE ENTREVISTAS**  
+
+**PERGUNTA 1:** "Você já trabalhou com algum projeto de IA?"  
+**COMO RESPONDER:**  
+"Sim, desenvolvi um aplicativo de finanças usando conceitos de IA e publiquei no GitHub. O projeto envolveu automação de cálculos e análise de dados."  
+
+**PERGUNTA 2:** "Qual linguagem você domina para IA?"  
+**COMO RESPONDER:**  
+"Minha principal linguagem é Python, com experiência em bibliotecas como Pandas, NumPy e TensorFlow."  
+
+**PERGUNTA 3:** "Como você avalia se um modelo está bom?"  
+**COMO RESPONDER:**  
+"Utilizo métricas como acurácia, precisão e recall, além de análise visual dos resultados."  
+
+**PERGUNTA 4:** "Você já trabalhou em equipe?"  
+**COMO RESPONDER:**  
+"Sim, participei de um projeto usando AWS e IA, colaborando com colegas e integrando diferentes partes do sistema."  
+
+**PERGUNTA 5:** "Por que escolheu IA aplicada?"  
+**COMO RESPONDER:**  
+"Porque combina com meu perfil criativo e analítico. Gosto de transformar dados e algoritmos em soluções práticas que impactam produtos e usuários."  
+
+---
+
+🎓 **TRILHA DIO RECOMENDADA**  
+
+**TRILHA:** *Bootcamp Python AI & Machine Learning*  
+
+**POR QUE ESSA TRILHA:**  
+Conecta diretamente com sua carreira escolhida, cobrindo fundamentos de Python, bibliotecas de dados, frameworks de IA e projetos práticos com GitHub. 
